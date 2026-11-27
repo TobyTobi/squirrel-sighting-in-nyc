@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Squirrel Sightings in NYC Parks</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Squirrel Sightings in NYC Parks</h1>
+    <p id="summary" class="subtitle"></p>
+  </header>
+
+  <main>
+    <section class="map-panel">
+      <svg id="map" role="img" aria-label="Map of squirrel sightings in New York City parks"></svg>
+      <div id="tooltip" class="tooltip" hidden></div>
+    </section>
+
+    <aside class="side-panel">
+      <h2>Primary fur color</h2>
+      <ul id="legend" class="legend"></ul>
+
+      <h2>Area</h2>
+      <select id="area-filter" aria-label="Filter by area"></select>
+
+      <h2>Sightings by park</h2>
+      <div id="park-bars"></div>
+
+      <p id="missing-note" class="note"></p>
+    </aside>
+  </main>
+
+  <script src="d3-array.min.js"></script>
+  <script src="d3-geo.min.js"></script>
+  <script src="world-geometry.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
